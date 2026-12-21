@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="./img/download.png">
+    <title>Nostra | Home</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Nostra</h1>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">collection</a>
+            <a href="contect.html">Contact Us</a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collections</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <!-- Sale Banner -->
+    <section class="sale-banner">
+        <p>SALE UP TO 50% OFF | LIMITED TIME OFFER</p>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Level Up Your Style</h1>
+            <p>Discover the latest fashion trends with Nostra.</p>
+            <a href="collection.html" class="shop-btn">Shop Now →</a>
+        </div>
+
+        <div class="hero-image">
+            <img src="./img/customer.jpg" alt="Fashion collection">
+        </div>
+    </section>
+
+    <!-- Brands -->
+    <section class="section">
+        <h2>Our Popular Brands</h2>
+
+        <div class="brands">
+            <h3>Nike</h3>
+            <h3>Adidas</h3>
+            <h3>Puma</h3>
+            <h3>Zara</h3>
+            <h3>H&M</h3>
+        </div>
+    </section>
+
+    <!-- Advantages -->
+    <section class="section">
+        <h2>Why Choose Nostra?</h2>
+
+        <div class="advantages">
+            <div class="advantage-card">
+                <h3> Free Shipping</h3>
+                <p>Enjoy free delivery on eligible orders.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3> Best Prices</h3>
+                <p>Get amazing fashion at affordable prices.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3> Quality Products</h3>
+                <p>Shop quality products for everyday style.</p>
+            </div>
+
+            <div class="advantage-card">
+                <h3> Easy Returns</h3>
+                <p>Simple and convenient return experience.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- New Arrivals -->
+    <section class="section">
+        <h2>New Arrivals</h2>
+
+        <div class="product-grid">
+            <div class="product-card" data-category="men">
+                <img src="./img/spyder.jpg" alt="Men's spyder">
+                <h3>spyder T-shirt</h3>
+                <p>₹699</p>
+            </div>
+
+            <div class="product-card" data-category="women">
+                <img src="./img/siky soft saree.jpg" alt="Women's dress">
+                <h3>saree</h3>
+                <p>₹2,099</p>
+            </div>
+
+            <div class="product-card" data-category="shoes">
+                <img src="./img/shoe polo.jpg" alt="polo">
+                <h3>polo</h3>
+                <p>₹3,499</p>
+            </div>
+
+            <div class="product-card" data-category="accessories">
+                <img src="./img/watch.jpg" alt="watch">
+                <h3>Anolog Watchs</h3>
+                <p>₹1999</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+        <h2>Join Our Newsletter</h2>
+        <p>Subscribe to receive updates about new arrivals and special offers.</p>
+
+        <form onsubmit="subscribeNewsletter(event)">
+            <input type="email" placeholder="Enter your email" required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h2>Nostra</h2>
+        <p>Style that speaks. Fashion that inspires.</p>
+        <p>© 2026 Nostra. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra | Contact Us</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Nostra</h1>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collections</a>
+        
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <section class="page-heading">
+        <h1>Contact Us</h1>
+        <p>We would love to hear from you!</p>
+    </section>
+
+    <section class="contact-container">
+
+        <div class="contact-info">
+            <h2>Get In Touch</h2>
+
+            <p>📍 Address: Trichy, Tamil Nadu, India</p>
+            <p>📧 Email: support@nostra.com</p>
+            <p>📞 Phone: +91 98765 43210</p>
+
+            <p>
+                Have questions about our products or services?
+                Send us a message.
+            </p>
+        </div>
+
+        <div class="contact-form">
+            <h2>Send Message</h2>
+
+            <form onsubmit="submitContact(event)">
+
+                <input type="text" id="name"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="email"
+                       placeholder="Your Email" required>
+
+                <input type="text" id="subject"
+                       placeholder="Subject" required>
+
+                <textarea id="message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </div>
+
+    </section>
+
+    <footer>
+        <h2>Nostra</h2>
+        <p>Style that speaks. Fashion that inspires.</p>
+        <p>© 2026 Nostra. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

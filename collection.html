@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nostra | Collections</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <h1>Nostra</h1>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="collection.html">Collections</a>
+            <a href="contact.html">Contact Us</a>
+        </div>
+
+        <div class="menu-icon" onclick="toggleMenu()">☰</div>
+    </nav>
+
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="index.html">Home</a>
+        <a href="collection.html">Collections</a>
+        <a href="contact.html">Contact Us</a>
+    </div>
+
+    <section class="page-heading">
+        <h1>Our Collections</h1>
+        <p>Explore our latest fashion collections.</p>
+    </section>
+
+    <!-- Search -->
+    <section class="collection-container">
+
+        <div class="search-container">
+            <input type="text" id="searchInput" placeholder="Search products..." onkeyup="searchProducts()">
+        </div>
+
+        <div class="collection-layout">
+
+            <!-- Filters -->
+            <aside class="filter-section">
+                <h2>Categories</h2>
+
+                <label>
+                    <input type="checkbox" value="men" onchange="filterProducts()">
+                    Men
+                </label>
+
+                <label>
+                    <input type="checkbox" value="women" onchange="filterProducts()">
+                    Women
+                </label>
+
+                <label>
+                    <input type="checkbox" value="shoes" onchange="filterProducts()">
+                    Shoes
+                </label>
+
+                <label>
+                    <input type="checkbox" value="accessories" onchange="filterProducts()">
+                    Accessories
+                </label>
+
+                <button class="clear-btn" onclick="clearFilters()">
+                    Clear Filters
+                </button>
+            </aside>
+
+            <!-- Products -->
+            <div class="products-area">
+
+                <div class="product-grid" id="productList">
+
+                    <div class="product-card" data-category="men">
+                        <img src="./img/polo.jpg" alt="Men's T-shirt">
+                        <h3>polo T-shirt</h3>
+                        <p>₹499</p>
+                    </div>
+                    <div class="product-card" data-category="men">
+                        <img src="./img/hoodie.jpg" alt="Men's hoodie">
+                        <h3>hoodie</h3>
+                        <p>₹1099</p>
+                    </div>
+                    <div class="product-card" data-category="men">
+                        <img src="./img/spyder.jpg" alt="Men's spyder">
+                        <h3>spyder T-shirt</h3>
+                        <p>₹699</p>
+                    </div>
+
+                    <div class="product-card" data-category="women">
+                        <img src="./img/blossom fashion.jpg" alt="Women's dress">
+                        <h3>kurthi</h3>
+                        <p>₹999</p>
+                    </div>
+                    <div class="product-card" data-category="women">
+                        <img src="./img/formel.jpg" alt="Women's dress">
+                        <h3>office wear</h3>
+                        <p>₹1,499</p>
+                    </div>
+                    <div class="product-card" data-category="women">
+                        <img src="./img/siky soft saree.jpg" alt="Women's dress">
+                        <h3>saree</h3>
+                        <p>₹2,099</p>
+                    </div>
+
+                    <div class="product-card" data-category="shoes">
+                        <img src="./img/adidas.jpg" alt="adidas">
+                        <h3>Adidas</h3>
+                        <p>₹2,499</p>
+                    </div>
+                    <div class="product-card" data-category="shoes">
+                        <img src="./img/nike.jpg" alt="nike">
+                        <h3>Nike</h3>
+                        <p>₹1,499</p>
+                    </div>
+                    <div class="product-card" data-category="shoes">
+                        <img src="./img/shoe polo.jpg" alt="polo">
+                        <h3>polo</h3>
+                        <p>₹3,499</p>
+                    </div>
+
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/chain.jpg" alt="chain">
+                        <h3>Classic spyderchain</h3>
+                        <p>₹799</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/chain gold.jpg" alt="gold">
+                        <h3>Classic artchain</h3>
+                        <p>₹499</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/ring.jpg" alt="ring">
+                        <h3>Dragon ring</h3>
+                        <p>₹299</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/music ing.jpg" alt="ring">
+                        <h3>Music ring</h3>
+                        <p>₹399</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/watch.jpg" alt="watch">
+                        <h3>Anolog Watchs</h3>
+                        <p>₹1999</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/smart.jpg" alt="watch">
+                        <h3>Smrat watch</h3>
+                        <p>₹3999</p>
+                    </div>
+                    <div class="product-card" data-category="accessories">
+                        <img src="./img/leather.jpg" alt="watch">
+                        <h3>Leather watch</h3>
+                        <p>₹2099</p>
+                    </div>
+                     
+                </div>
+
+
+
+            </div>
+
+            <p id="noResults" class="no-results">
+                No products found!
+            </p>
+
+        </div>
+        </div>
+    </section>
+
+    <footer>
+        <h2>Nostra</h2>
+        <p>Style that speaks. Fashion that inspires.</p>
+        <p>© 2026 Nostra. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
